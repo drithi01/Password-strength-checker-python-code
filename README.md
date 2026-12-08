@@ -1,6 +1,7 @@
 # Password-strength-checker-python-code
-#A Python program that checks the strength of the password 
+A Python program that checks the strength of the password 
 #CODE
+```python
 password=input("enter password") #accepts password as input from the user
 has_upper = False
 has_lower = False
@@ -32,4 +33,4 @@ if score<2:
 elif score<=3:
       print("password is medium") 
 else:
-    print("Password is strong")
+    print("Password is strong")       ```
