@@ -1,6 +1,7 @@
 # Password-strength-checker-python-code
 A Python program that checks the strength of the password 
      FEATURES
+     
      1.Checks for uppercase and lowercase letters
      2.checks if the password contains digits
      3.Checks if the password contains special characters
